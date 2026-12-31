@@ -1,7 +1,8 @@
 {
 // À compléter : collez l'adresse entre les guillemets, le lien apparaît dans « Contact ».
 const RESEAUX = {
-  Instagram: "",
+  Facebook: "",
+  Instagram: "https://www.instagram.com/build_mobile_/",
 };
 
 const $ = (s, r = document) => r.querySelector(s);

@@ -29,6 +29,7 @@
 @media(max-width:680px){
   .card{grid-template-columns:minmax(0,1fr);padding:30px 26px 0}.card .phone{--w:210px;justify-self:center}.card .screen{aspect-ratio:1/1.1}
   .card .fine{padding-bottom:30px}
+  .stores .pill{padding:0 15px;font-size:16px}.stores .pill::before{margin-right:7px!important}
   .row{align-items:start}.row small{grid-column:2;justify-self:start;margin-top:4px}
 }
 

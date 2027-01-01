@@ -1,0 +1,52 @@
+/* Pages /apps/ (en complément de site.css) */
+.list{max-width:824px;margin:auto;padding:clamp(96px,13svh,150px) 22px 90px}
+.list h1{font-size:clamp(48px,8vw,88px)}
+.list>.lead{margin-top:14px;color:var(--soft)}
+.list h2{font-size:clamp(26px,3.3vw,36px);margin-top:64px}
+.card,.row{position:relative}
+.card h3 a,.row h3 a{color:inherit}
+.card h3 a::after,.row h3 a::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.card h3 a:hover,.row h3 a:hover{text-decoration:none}
+.card h3 a:focus-visible,.row h3 a:focus-visible{outline:none}
+.card:has(h3 a:focus-visible),.row:has(h3 a:focus-visible){outline:3px solid #4aa3ff;outline-offset:3px}
+
+.card{margin-top:36px;border-radius:30px;background:#000;color:#f5f5f7;overflow:clip;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 40px;padding:44px 48px 0 44px}
+.card .appicon{margin:0 0 20px;width:76px;height:76px;border-radius:18px;box-shadow:0 0 0 1px #333}
+.card p{margin-top:10px;font-size:19px;line-height:1.4}
+.card .fine{font-size:15px;color:#a1a1a6;padding-bottom:44px;margin-top:18px}
+.card .phone{--w:230px;align-self:end;padding-bottom:0;border-radius:39px 39px 0 0}
+.card .screen{aspect-ratio:1/1.5;border-radius:32px 32px 0 0}
+.stores{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px!important;position:relative;z-index:1}
+.stores .pill{white-space:nowrap}
+[data-os] .stores .pill{background:none;color:#fff;box-shadow:inset 0 0 0 1px #86868b}
+[data-os] .stores .pill.best{background:#fff;color:#000;box-shadow:none;order:-1}
+
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 18px;align-items:center;padding:20px 0;border-bottom:1px solid #d2d2d7}
+.row>:first-child{width:64px;height:64px;border-radius:15px;box-shadow:0 0 0 1px #0000001a}
+.row h3{font-size:21px;letter-spacing:-.025em}
+.row p{font-size:16px;line-height:1.38;color:var(--soft)}
+.row small{font-size:13px;font-weight:500;color:#424245;background:var(--fog);border-radius:99px;padding:6px 12px;white-space:nowrap}
+@media(max-width:680px){
+  .card{grid-template-columns:minmax(0,1fr);padding:30px 26px 0}.card .phone{--w:210px;justify-self:center}.card .screen{aspect-ratio:1/1.1}
+  .card .fine{padding-bottom:30px}
+  .row{align-items:start}.row small{grid-column:2;justify-self:start;margin-top:4px}
+}
+
+/* page d'une app */
+.solo{background:#000;color:#f5f5f7;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 7vw;align-items:center;padding:96px var(--pad) 0}
+.solo .appicon{margin:0 0 22px;box-shadow:0 0 0 1px #333}
+.solo h1{font-size:clamp(46px,6.4vw,84px);line-height:1}
+.solo .lead{margin-top:16px;max-width:24em}
+.solo .fine{color:#a1a1a6}
+.solo .phone{--w:min(340px,38vw,46svh);align-self:end;padding-bottom:0;border-radius:calc(var(--w)*.17) calc(var(--w)*.17) 0 0}
+.solo .screen{aspect-ratio:1/1.75;border-radius:calc(var(--w)*.138) calc(var(--w)*.138) 0 0}
+.opening{display:none;margin-top:22px;font-size:17px}
+[data-opening=ios] .opening.ios,[data-opening=android] .opening.android{display:block}
+.qr{display:flex;align-items:center;gap:18px;margin-top:34px;max-width:360px;font-size:17px;line-height:1.35}
+.qr img{width:132px;height:132px;border-radius:14px;flex:none}
+[data-os] .qr{display:none}
+@media(max-width:720px){
+  .solo{grid-template-columns:minmax(0,1fr);align-content:space-between;gap:44px;text-align:center}
+  .solo .appicon{margin-inline:auto}.solo .lead{margin-inline:auto}.solo .stores{justify-content:center}.solo .qr{margin-inline:auto;text-align:left}
+  .solo .phone{--w:min(64vw,270px);justify-self:center}.solo .screen{aspect-ratio:1/1.2}
+}
